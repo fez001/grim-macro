@@ -1,0 +1,6 @@
+# Binaries and clips stay out of git
+*.sdclip
+*.exe
+*.zip
+*.mp4
+spawndetector.test
